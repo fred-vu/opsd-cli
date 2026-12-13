@@ -18,7 +18,7 @@ class SetupDocumentationTest < Minitest::Test
     assert_includes File.read(path("README.md")), "[Setup](./docs/getting-started/setup.md)"
     assert_includes File.read(path("docs/index.md")), "[Setup](./getting-started/setup.md)"
     assert_includes File.read(path("docs/getting-started/install.md")), "[Setup](./setup.md)"
-    assert_includes File.read(path("docs/getting-started/development-setup.md")), "[Setup](./setup.md)"
+    assert_includes File.read(path("docs/getting-started/development-setup.md")), "[Setup](/docs/setup)"
     assert_includes File.read(path("docs/getting-started/quickstart.md")), "[Setup](./setup.md)"
   end
 

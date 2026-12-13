@@ -2,7 +2,7 @@
 
 This page covers the local checkout workflow for contributing to OPSd CLI.
 
-For the canonical configuration workflow after install, see [Setup](./setup.md).
+For the canonical configuration workflow after install, see [Setup](/docs/setup).
 
 ## Run From The Repository
 
